@@ -1,0 +1,18 @@
+.portfolio-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.markdown-body h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; }
+.markdown-body h2 { font-size: 1.5em; font-weight: bold; margin: 0.83em 0; }
+.markdown-body h3 { font-size: 1.17em; font-weight: bold; margin: 1em 0; }
+.markdown-body p { margin: 1em 0; }
+.markdown-body ul, .markdown-body ol { margin: 1em 0; padding-left: 2em; }
+.markdown-body code { background: #f3f4f6; padding: 0.2em 0.4em; border-radius: 4px; }
+.markdown-body pre { background: #1f2937; color: #f9fafb; padding: 1em; border-radius: 8px; overflow-x: auto; }
+.markdown-body pre code { background: transparent; padding: 0; }
+.markdown-body blockquote { border-left: 4px solid #3b82f6; padding-left: 1em; color: #6b7280; margin: 1em 0; }
